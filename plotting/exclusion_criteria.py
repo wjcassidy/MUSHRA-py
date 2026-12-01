@@ -28,10 +28,10 @@ from common import DEFAULT_RESULTS_DIR, FILENAME_RE
 # Settings
 BYPASS = True                                # Include every subject, ignoring all criteria below
 HIDDEN_REF_CONDITION = "target"               # Condition name of the hidden reference
-HIDDEN_REF_MIN_RATING = 80                   # Hidden reference ratings below this count as a miss
-HIDDEN_REF_MAX_MISSES = 3                  # Exclude subjects with more misses than this
+HIDDEN_REF_MIN_RATING = 90                   # Hidden reference ratings below this count as a miss
+HIDDEN_REF_MAX_MISSES = 5                  # Exclude subjects with more misses than this
 HIDDEN_REF_INCLUDE_REPEATS = True             # Count misses on repeated trials (repeat=1) as well
-REPEAT_CONSISTENCY_ENABLED = True            # Exclude subjects who rate repeated trials inconsistently
+REPEAT_CONSISTENCY_ENABLED = False            # Exclude subjects who rate repeated trials inconsistently
 REPEAT_CONSISTENCY_MAX_MEAN_DIFF = 15         # Max mean |original - repeat| rating difference
 
 
