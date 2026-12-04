@@ -1,4 +1,4 @@
-# py-MUSHRA
+# MUSHRA-py
 
 A local MUSHRA-style listening test: a React UI drives a Python backend that plays Ambisonic `.wav` stimuli in realtime and records ratings to a timestamped CSV. All audio is rendered by the Python process straight to the selected output device; the browser never plays audio itself.
 
